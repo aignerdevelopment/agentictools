@@ -27,6 +27,20 @@ workflow = ["release"]
 mcp = ["example-remote"]
 tool = ["example-tool"]
 
+# "default" mirrors "recommended": a bare `harnessator enable agentictools`
+# (no profile) applies it and announces the choice - several profiles
+# without a "default" would refuse with the list instead. When the
+# recommendation changes, keep "default" in step (same commit, as always).
+[profiles."default"]
+rule = ["00-agentictools-source-of-truth", "05-docs-wiki", "06-development-status", "07-devenvironment", "10-code-style", "20-git-workflow", "30-security"]
+skill = ["example-skill"]
+prompt = ["code-review"]
+hook = ["shared-format"]
+agent = ["code-reviewer"]
+workflow = ["release"]
+mcp = ["example-remote"]
+tool = ["example-tool"]
+
 [profiles."jira"]
 skill = ["jira-issue"]
 tool = ["jira-tool"]

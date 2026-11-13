@@ -53,6 +53,38 @@
         "example-tool"
       ]
     },
+  "default": {
+      "rules": [
+        "00-agentictools-source-of-truth",
+        "05-docs-wiki",
+        "06-development-status",
+        "07-devenvironment",
+        "10-code-style",
+        "20-git-workflow",
+        "30-security"
+      ],
+      "skills": [
+        "example-skill"
+      ],
+      "prompts": [
+        "code-review"
+      ],
+      "hooks": [
+        "shared-format"
+      ],
+      "agents": [
+        "code-reviewer"
+      ],
+      "workflows": [
+        "release"
+      ],
+      "mcp": [
+        "example-remote"
+      ],
+      "tools": [
+        "example-tool"
+      ]
+    },
     "jira": {
       "skills": [
         "jira-issue"
